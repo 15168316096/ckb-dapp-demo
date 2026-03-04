@@ -172,6 +172,12 @@ Create a GitHub Release from the tag for changelog and binary assets if needed.
 
 ---
 
+## Feedback & improvements
+
+Development notes and issues (DAO cell_dep resolve, wallet rate limiting, signing/connection with CCC) are documented against [ckb-dev-skills v0.1](https://github.com/chenyukang/ckb-dev-skills/tree/v0.1): see [docs/FEEDBACK_AND_IMPROVEMENTS.md](docs/FEEDBACK_AND_IMPROVEMENTS.md).
+
+---
+
 ## References
 
 - [Nervos DAO RFC 0023](https://github.com/nervosnetwork/rfcs/blob/master/rfcs/0023-dao-deposit-withdraw/0023-dao-deposit-withdraw.md)
